@@ -154,7 +154,7 @@ get_purses_by_payee(payee: Address) -> Vec<Purse>
 
 ## Contract Address
 
-`CONTRACT_ADDRESS_HERE`
+`CAKNJCBAIIQUIMCLWSTPQOE2AQZOMDXLI5AQXCSECZYOILHS4GQCBNFH`
 
 ## Example Transaction Hash
 
