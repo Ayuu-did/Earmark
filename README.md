@@ -1,4 +1,4 @@
-# Earmark — Purpose-Bound Money on Stellar
+# Earmark Purpose-Bound Money on Stellar
 
 A Soroban smart contract and Next.js DApp that replaces closed-loop benefit cards, travel advances, and unverifiable grant disbursement with programmable, self-enforcing restricted-use funds on Stellar.
 
