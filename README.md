@@ -1,4 +1,4 @@
-# Earmark Purpose-Bound Money on Stellar
+# Earmark — Purpose-Bound Money on Stellar
 
 A Soroban smart contract and Next.js DApp that replaces closed-loop benefit cards, travel advances, and unverifiable grant disbursement with programmable, self-enforcing restricted-use funds on Stellar.
 
@@ -8,14 +8,14 @@ Earmark enables sponsors to fund "purses" that beneficiaries can **only** spend 
 
 ## Features
 
-- **Programmable Restrictions** - Purse funds can only be transferred to pre-approved merchant addresses
-- **On-Chain Enforcement** - Smart contract prevents unauthorized withdrawals and overspending
-- **Real-Time Transparency** - All state changes emit events, polled every 5 seconds
-- **Multi-Role Architecture** - Sponsors, beneficiaries, and merchants each get tailored dashboards
-- **Expiry & Reclaim** - Sponsors set expiry timestamps and reclaim unspent funds after expiry
-- **Early Revoke** - Sponsors can revoke purses at any time, returning remaining funds
-- **Dynamic Allowlist** - Add or remove payees while the purse is active
-- **Transaction Lifecycle** - Simulate → Sign → Send → Poll with toast notifications per phase
+- **Programmable Restrictions** — Purse funds can only be transferred to pre-approved merchant addresses
+- **On-Chain Enforcement** — Smart contract prevents unauthorized withdrawals and overspending
+- **Real-Time Transparency** — All state changes emit events, polled every 5 seconds
+- **Multi-Role Architecture** — Sponsors, beneficiaries, and merchants each get tailored dashboards
+- **Expiry & Reclaim** — Sponsors set expiry timestamps and reclaim unspent funds after expiry
+- **Early Revoke** — Sponsors can revoke purses at any time, returning remaining funds
+- **Dynamic Allowlist** — Add or remove payees while the purse is active
+- **Transaction Lifecycle** — Simulate → Sign → Send → Poll with toast notifications per phase
 
 ## Tech Stack
 
@@ -154,7 +154,7 @@ get_purses_by_payee(payee: Address) -> Vec<Purse>
 
 ## Contract Address
 
-`CAKNJCBAIIQUIMCLWSTPQOE2AQZOMDXLI5AQXCSECZYOILHS4GQCBNFH`
+`CONTRACT_ADDRESS_HERE`
 
 ## Example Transaction Hash
 
